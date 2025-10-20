@@ -1,0 +1,7 @@
+{
+  "name": "CEPER GENERACIÓN DEL 27 HALLOWEEN",
+  "description": "Upload or take a photo and this AI will apply an artistic, spooky filter perfect for Halloween, inspired by classic suspense cinema.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
